@@ -1,5 +1,9 @@
 # Rates of Advance Data (ROADATA)
 
+[![Data: public domain / CC0 1.0](https://img.shields.io/badge/data-public%20domain%20%2F%20CC0%201.0-lightgrey.svg)](LICENSE)
+
+**Status: stable.** Data complete; corrections welcome.
+
 ## Sources
 
 The `docs/` directory holds three research papers by Robert L. Helmbold, US Army Concepts Analysis Agency (CAA), Bethesda, MD. All three are approved for public release. DTIC's scans are mirrored on the Internet Archive (archive.org links below).
