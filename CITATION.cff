@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+title: "Rates of Advance Data (ROADATA)"
+type: dataset
+authors:
+  - family-names: Arnold
+    given-names: Jeffrey B.
+repository-code: https://github.com/jrnold/roadata
+license: CC0-1.0
+keywords:
+  - rates of advance
+  - land combat
+  - military history
+  - operations research
+abstract: >-
+  Data bases and notes transcribed from CAA-RP-90-04, A Compilation of Data on Rates of Advance in
+  Land Combat Operations (Helmbold, 1990). Appendix A compiles 30 data bases of historical advances,
+  and Appendix B collects 26 anecdotal notes on rates of advance. The repository also holds the three
+  CAA research papers by Helmbold on rates of advance.
+references:
+  - type: report
+    title: "A Compilation of Data on Rates of Advance in Land Combat Operations"
+    authors:
+      - family-names: Helmbold
+        given-names: Robert L.
+    institution:
+      name: U.S. Army Concepts Analysis Agency
+    number: CAA-RP-90-04
+    year: 1990
+    notes: DTIC ADA220426
